@@ -21,4 +21,8 @@
     Тогда он видит сообщение «Корзина пуста»
 Сравнение Gherkin и user story 
 <img width="2556" height="1179" alt="FUA4FiW9_wYUieXAzTN0081nHZmXFffTmexhuuy0yufBRx_9b-NNOhoAcvNxdpQ-472jT26SIfr-PrPy1spOewir" src="https://github.com/user-attachments/assets/ede65fc1-6018-4953-b8e7-97a379a684ff" />
+User Story — «Хочу пирог».
+· Условия приёмки — «Пирог должен быть сладкий и с яблоками».
+· Gherkin — пошаговый рецепт: «Возьми яблоки. Добавь сахар. Поставь в духовку. Проверь, что пропёкся».
 
+Один и тот же смысл, но разная степень подробности. И только рецепт может выполнить робот-повар.

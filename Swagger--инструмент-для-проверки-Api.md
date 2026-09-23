@@ -74,3 +74,7 @@ paths:
 
 <img width="875" height="357" alt="image" src="https://github.com/user-attachments/assets/0678c2c4-dd57-46d6-87e8-ce4a657b3e21" />
 
+И вот что ты видишь в итоге: 
+<img width="1179" height="2556" alt="image" src="https://github.com/user-attachments/assets/ebc4f1e5-e0d8-4bee-9254-47e40fc99873" />
+
+

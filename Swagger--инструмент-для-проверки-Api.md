@@ -71,5 +71,6 @@ paths:
                       description: Остаток на складе
         '400':
           description: Неверная категория
-<img width="2556" height="1179" alt="FUA4FiW9_wYUieXAzTN0081nHZmXFffTmexhuuy0yufBRx_9b-NNOhoAcvNxdpQ-472jT26SIfr-PrPy1spOewir" src="https://github.com/user-attachments/assets/1d5354e7-a4ea-4804-9167-18ae27edc9c1" />
+
+[table_20260923.csv](https://github.com/user-attachments/files/32580299/table_20260923.csv)
 

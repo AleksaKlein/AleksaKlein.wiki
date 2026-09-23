@@ -72,5 +72,5 @@ paths:
         '400':
           description: Неверная категория
 
-[table_20260923.csv](https://github.com/user-attachments/files/32580299/table_20260923.csv)
+<img width="875" height="357" alt="image" src="https://github.com/user-attachments/assets/0678c2c4-dd57-46d6-87e8-ce4a657b3e21" />
 
